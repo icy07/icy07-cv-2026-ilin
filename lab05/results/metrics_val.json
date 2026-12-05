@@ -1,0 +1,16 @@
+{
+ "variant": 7,
+ "model": "yolo11n.pt",
+ "epochs": 40,
+ "imgsz": 640,
+ "mAP50": 0.9697,
+ "mAP50_95": 0.8288,
+ "precision": 0.938,
+ "recall": 0.9245,
+ "AP50_95_per_class": {
+  "Birman": 0.8935,
+  "Siamese": 0.8926,
+  "english_setter": 0.7096,
+  "pomeranian": 0.8193
+ }
+}
